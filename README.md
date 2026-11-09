@@ -7,7 +7,7 @@
   <a href="mailto:anilkumarlucky07@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-I build machine-learning systems end to end: I put together the data, train and evaluate models, and ship them as working services. My work spans applied ML on real-world data, computer vision, NLP for Indian languages and agentic AI.
+I build machine-learning systems end to end: I put together the data, train and evaluate models, and ship them as working services. My work spans applied ML on real-world data, computer vision, NLP for Indian languages and agentic AI. I'm also an open-source contributor.
 
 M.Tech Data Science, **Amrita Vishwa Vidyapeetham, Bengaluru** · [AWS Certified Cloud Practitioner](https://www.credly.com/badges/f46bd25d-9a60-45c8-9128-f1b91df28c22/linked_in?t=tfn67j)
 
@@ -17,14 +17,21 @@ M.Tech Data Science, **Amrita Vishwa Vidyapeetham, Bengaluru** · [AWS Certified
 
 | Project | What it is | Result |
 |---|---|---|
+| [**Kavach**](https://github.com/lucky07-07/kavach-scam-call-guardian) | Scam-call guardian for elderly Telugu and Hindi speakers: 8 agents on Gnani Prisma, Evon and Timbre warn the listener, alert the family and seal the evidence on Bitcoin. The LLM argues; code decides. [Live site](https://kavach-scam-call-guardian.vercel.app) | **22/22** genuine calls left alone; Telugu verdict in **9–12 s** |
 | [**AppealIQ**](https://github.com/lucky07-07/appealiq-health-plan-appeals-analytics) | Predicts which health-plan denials get overturned, using 42,710 real California medical-review decisions. Power BI, ML, NLP and anomaly detection. | ROC-AUC **0.736** on unseen years; top-risk decile **90.5%** overturned |
-| [**Return-Risk Scorer**](https://github.com/lucky07-07/rto-return-risk-scorer) | Flags cash-on-delivery orders likely to be returned before they ship. CatBoost + SHAP behind FastAPI, with a [live demo](https://cod-return-risk-scorer.onrender.com/). | Deployed and tested in CI; explains every score |
 | [**KIC-COCO**](https://github.com/lucky07-07/KIC-COCO-Kannada-Image-Captioning) | First MS COCO-scale Kannada image-caption benchmark (250K captions, 50K images), with six captioning architectures and two zero-shot VLMs evaluated on it. | SacreBLEU-4 **68.65**, BERTScore **84.02** · paper under review |
 | [**AgroVision-7**](https://github.com/lucky07-07/rice-leaf-disease-classification) | Fine-grained rice-leaf disease classification across 7 classes, using an Optuna-tuned ViT + Swin + ConvNeXt ensemble. | **97.48%** accuracy, **0.975** macro-F1 |
-| [**SustainSched**](https://github.com/lucky07-07/autonomous-carbon-k8s-scheduler) | AI agent that schedules Kubernetes workloads by grid carbon intensity. LangGraph + local Llama 3.2 + XGBoost forecasting. | Forecaster R² **0.917** across 14 regions |
-| [**Sentient**](https://github.com/lucky07-07/sentient) | Agentic RAG terminal that tracks 8 AI news sources and checks every claim against its sources before publishing. | Draft → verify → revise loop |
 
 More: [real-time geospatial monitoring](https://github.com/lucky07-07/geospatial-monitoring-system) (Kafka, PostGIS, PySpark, PyTorch)
+
+### Open source
+
+| Project | Contribution | Status |
+|---|---|---|
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | [Skill commands run only from words a person typed, never from webhooks, peers or apps](https://github.com/milind-soni/OpenMausBot/pull/4290) | Merged |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | [Cycle bots with Ctrl+Shift+\] / \[ on Windows and Linux](https://github.com/milind-soni/OpenMausBot/pull/4289) | Merged |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | [Open bots in sidebar order with Cmd+1..9](https://github.com/milind-soni/OpenMausBot/pull/4285) | Merged |
+| [Kornia](https://github.com/kornia/kornia) | [Default the hub cache directories to an absolute per-user path](https://github.com/kornia/kornia/pull/6222) | In review |
 
 ---
 
