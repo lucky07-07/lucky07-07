@@ -1,36 +1,39 @@
-<div align="center">
-  <h1>Anil Kumar</h1>
-  <p><strong>Data Scientist · AI Engineer</strong></p>
-  <p>I build applied ML systems, from datasets and evaluation to working services.</p>
-  <p>
-    <a href="https://portfolio-phi-five-40.vercel.app/">Portfolio</a> ·
-    <a href="https://www.linkedin.com/in/anil-kumar-29884a17a/">LinkedIn</a> ·
-    <a href="https://www.kaggle.com/anilkumarluck">Kaggle</a> ·
-    <a href="mailto:anilkumarlucky07@gmail.com">Email</a>
-  </p>
-</div>
+<p align="center"><img src="assets/profile-cover.svg" width="100%" alt="Anil Kumar, Data Scientist and AI Engineer based in Bengaluru"></p>
 
----
+<p align="center">
+  <a href="https://portfolio-phi-five-40.vercel.app/"><strong>Portfolio</strong></a> ·
+  <a href="https://www.linkedin.com/in/anil-kumar-29884a17a/">LinkedIn</a> ·
+  <a href="https://www.kaggle.com/anilkumarluck">Kaggle</a> ·
+  <a href="mailto:anilkumarlucky07@gmail.com">Email</a>
+</p>
 
-My work spans multilingual AI for Indian languages, computer vision, and applied ML. **M.Tech in Data Science** · Amrita Vishwa Vidyapeetham, Bengaluru. [AWS Certified Cloud Practitioner](https://www.credly.com/badges/f46bd25d-9a60-45c8-9128-f1b91df28c22/linked_in?t=tfn67j)
+I build applied ML systems, from datasets and evaluation to working services. My work spans AI for Indian languages, computer vision, and data science. **M.Tech in Data Science** · Amrita Vishwa Vidyapeetham, Bengaluru. [AWS Certified Cloud Practitioner](https://www.credly.com/badges/f46bd25d-9a60-45c8-9128-f1b91df28c22/linked_in?t=tfn67j)
 
-## Recent work
+## Featured projects
 
-| Project | What I built |
-| :--- | :--- |
-| **NammaVoice** | Voice-first civic reporting for Bengaluru. The demo turns Kannada, Telugu, Hindi, English, and code-mixed speech into trackable tickets and flags same-category reports within **30 m**. [Code](https://github.com/lucky07-07/nammavoice-civic-voice-platform) · [Demo](https://nammavoice-bengaluru.vercel.app) |
-| **Nirantar** | A reinforcement learning controller for shared solar and battery storage, evaluated on **50 held-out weeks** of Pune power-outage data. [Code](https://github.com/lucky07-07/nirantar-reinforcement-learning) · [Project site](https://lucky07-07.github.io/nirantar-reinforcement-learning/) |
-| **ML, Deep Learning & Computer Vision** | An open self-study course from foundational maths to Vision Transformers, with diagrams, runnable notebooks, and quizzes. [Course](https://github.com/lucky07-07/Complete-ML-DL-Computer-Vision-Mastery) |
-| **Kavach** | A scam-call guardian for older Telugu and Hindi speakers. In its evaluation, all **22 genuine calls** went unflagged and Telugu verdicts took **9–12 seconds**. [Code](https://github.com/lucky07-07/kavach-scam-call-guardian) · [Demo](https://kavach-scam-call-guardian.vercel.app) |
+<p align="center">
+  <a href="https://github.com/lucky07-07/nammavoice-civic-voice-platform"><img src="assets/nammavoice.svg" width="48%" alt="NammaVoice, multilingual civic reporting for Bengaluru"></a>
+  <a href="https://github.com/lucky07-07/nirantar-reinforcement-learning"><img src="assets/nirantar.svg" width="48%" alt="Nirantar, reinforcement learning for solar and battery control"></a>
+  <br>
+  <a href="https://github.com/lucky07-07/Complete-ML-DL-Computer-Vision-Mastery"><img src="assets/ml-course.svg" width="48%" alt="ML and Computer Vision, an open course from foundational maths to Vision Transformers"></a>
+  <a href="https://github.com/lucky07-07/kavach-scam-call-guardian"><img src="assets/kavach.svg" width="48%" alt="Kavach, a scam-call guardian for Telugu and Hindi speakers"></a>
+</p>
 
-## Selected research & analytics
+| Project | Highlights |
+| --- | --- |
+| **NammaVoice** | Tracks civic reports in Kannada, Telugu, Hindi, English, and code-mixed speech. Flags same-category reports within **30 m**. [Live demo](https://nammavoice-bengaluru.vercel.app) |
+| **Nirantar** | Shared solar and battery controller evaluated on **50 held-out weeks** of Pune power-outage data. [Project site](https://lucky07-07.github.io/nirantar-reinforcement-learning/) |
+| **ML & Computer Vision** | Open course with diagrams, runnable notebooks, and quizzes, covering foundational maths through Vision Transformers. [Course](https://github.com/lucky07-07/Complete-ML-DL-Computer-Vision-Mastery) |
+| **Kavach** | Scam-call guardian for older Telugu and Hindi speakers. All **22 genuine calls** went unflagged in its evaluation. Telugu verdicts took **9–12 seconds**. [Live demo](https://kavach-scam-call-guardian.vercel.app) |
+
+## Research & analytics
 
 | Project | Evaluation |
-| :--- | :--- |
-| **KIC-COCO** | A Kannada image-caption benchmark with **250,000 captions** across **50,000 images**. Evaluated six captioning architectures and two zero-shot vision-language models. [Dataset and benchmark](https://github.com/lucky07-07/KIC-COCO-Kannada-Image-Captioning) |
-| **Knee MRI Abnormality Detection** | A multi-series ConvNeXt ensemble trained with labels derived from multilingual radiology reports. Reached **0.907 macro ROC-AUC** on 58 radiologist-labelled studies. [Experiments](https://github.com/lucky07-07/knee-mri-abnormality-detection#experiments) |
-| **AppealIQ** | Analysed **42,710** California independent medical-review decisions. Reached **0.736 ROC-AUC** on unseen years. [Analysis](https://github.com/lucky07-07/appealiq-health-plan-appeals-analytics) |
-| **AgroVision-7** | Classified seven rice-leaf disease categories with a ViT, Swin, and ConvNeXt ensemble, reaching **97.48% accuracy** and **0.975 macro-F1**. [Code and results](https://github.com/lucky07-07/rice-leaf-disease-classification) |
+| --- | --- |
+| [**KIC-COCO**](https://github.com/lucky07-07/KIC-COCO-Kannada-Image-Captioning) | Kannada image-caption benchmark with **250,000 captions** across **50,000 images**. Evaluated six captioning architectures and two zero-shot vision-language models. |
+| [**Knee MRI Abnormality Detection**](https://github.com/lucky07-07/knee-mri-abnormality-detection#experiments) | A multi-series ConvNeXt ensemble trained with labels derived from multilingual radiology reports. Reached **0.907 macro ROC-AUC** on 58 radiologist-labelled studies. |
+| [**AppealIQ**](https://github.com/lucky07-07/appealiq-health-plan-appeals-analytics) | Analysed **42,710** California independent medical-review decisions. Reached **0.736 ROC-AUC** on unseen years. |
+| [**AgroVision-7**](https://github.com/lucky07-07/rice-leaf-disease-classification) | Reached **97.48% accuracy** and **0.975 macro-F1** across seven rice-leaf disease categories with a ViT, Swin, and ConvNeXt ensemble. |
 
 I also built a streaming pipeline and map dashboard for satellite, aircraft, and weather data. [Geospatial monitoring system](https://github.com/lucky07-07/geospatial-monitoring-system)
 

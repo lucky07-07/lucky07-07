@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+  <title id="title">Anil Kumar · Data Scientist and AI Engineer</title>
+  <desc id="desc">A dark navy cover with mint typography and an abstract isometric data plot.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#131d2d"/><stop offset="1" stop-color="#142b32"/></linearGradient>
+    <linearGradient id="line" x2="1" y2="0"><stop stop-color="#527d8e"/><stop offset="1" stop-color="#8af0c1"/></linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#82d8b6" opacity=".24"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1118" height="298" rx="22" fill="url(#bg)" stroke="#416271" stroke-width="2"/>
+  <rect x="651" y="19" width="447" height="262" rx="12" fill="url(#dots)"/>
+  <path d="M47 67h40" stroke="#8af0c1" stroke-width="3" stroke-linecap="round"/>
+  <text x="100" y="74" fill="#a7ebd1" font-family="Consolas,monospace" font-size="19" letter-spacing="3">BENGALURU, INDIA</text>
+  <text x="45" y="159" fill="#f3f8ff" font-family="Segoe UI,Arial,sans-serif" font-size="82" font-weight="700">Anil Kumar</text>
+  <text x="49" y="213" fill="#bcdbdf" font-family="Segoe UI,Arial,sans-serif" font-size="30">Data Scientist · AI Engineer</text>
+  <path d="M50 255h496" stroke="#46636e" stroke-width="1"/>
+  <g transform="translate(644 29)">
+    <path d="m30 154 158-93 224 72-153 92zM63 164l157-93M95 174l157-92M128 184l156-92M161 195l155-92M194 205l154-92M227 215l153-92M69 131l229 71M109 108l227 71M148 84l226 72" fill="none" stroke="#79b8b6" opacity=".48"/>
+    <path d="m78 153 61-29 44 6 62-46 54 5 42-39 42 5" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M245 84v69m96-103v99m42-94v84" fill="none" stroke="#8af0c1" stroke-dasharray="4 5" opacity=".6"/>
+    <g fill="#b7ffda" stroke="#172b33" stroke-width="2">
+      <circle cx="78" cy="153" r="4"/><circle cx="139" cy="124" r="4"/><circle cx="183" cy="130" r="4"/>
+      <circle cx="245" cy="84" r="5"/><circle cx="299" cy="89" r="4"/><circle cx="341" cy="50" r="5"/><circle cx="383" cy="55" r="5"/>
+    </g>
+    <circle cx="383" cy="55" r="13" fill="none" stroke="#8af0c1" opacity=".65"/>
+  </g>
+</svg>
