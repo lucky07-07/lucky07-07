@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="220" viewBox="0 0 1120 220" role="img" aria-labelledby="name">
   <title id="name">Anil Kumar, Data Scientist and AI Engineer</title>
-  <rect x="1" y="1" width="1118" height="218" rx="16" fill="#f6f4ec" stroke="#cecfc2" stroke-width="2"/>
-  <path d="M52 48h39" fill="none" stroke="#556e58" stroke-width="4" stroke-linecap="round"/>
-  <text x="48" y="126" fill="#20352c" font-family="Georgia,serif" font-size="83">Anil Kumar</text>
-  <text x="53" y="177" fill="#465a50" font-family="Segoe UI,Arial,sans-serif" font-size="33">Data Scientist · AI Engineer</text>
-  <path d="M878 44v132" stroke="#cecfc2" stroke-width="2"/>
-  <text x="909" y="154" fill="#56705e" font-family="Georgia,serif" font-size="92" letter-spacing="-8">AK</text>
+  <rect x="1" y="1" width="1118" height="218" rx="16" fill="#192538" stroke="#50647c" stroke-width="2"/>
+  <path d="M52 48h39" fill="none" stroke="#a8caff" stroke-width="4" stroke-linecap="round"/>
+  <text x="48" y="126" fill="#f5f8ff" font-family="Georgia,serif" font-size="83">Anil Kumar</text>
+  <text x="53" y="177" fill="#c8d7ee" font-family="Segoe UI,Arial,sans-serif" font-size="33">Data Scientist · AI Engineer</text>
+  <path d="M878 44v132" stroke="#50647c" stroke-width="2"/>
+  <text x="909" y="154" fill="#a8caff" font-family="Georgia,serif" font-size="92" letter-spacing="-8">AK</text>
 </svg>
